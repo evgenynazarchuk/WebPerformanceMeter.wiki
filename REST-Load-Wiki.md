@@ -1,4 +1,4 @@
-# HTTP Load Title
+# REST Load Title
 
 ## Simple 1
 
