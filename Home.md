@@ -2,6 +2,6 @@
 
 # Setup
 
-# Write first load test
+# First load test
 
 # Run test
