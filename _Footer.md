@@ -1,1 +1,1 @@
-It is footer
+It is common footer
