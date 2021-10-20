@@ -1,4 +1,4 @@
-Welcome to the Web Performance Meter wiki!
+# Welcome to the Web Performance Meter wiki!
 
 # Info
 
